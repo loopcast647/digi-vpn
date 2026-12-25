@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/loopcast647/digi-vpn/releases/download/v1.0/DigiVPN.apk",
-  "notes": "Digi VPN v1.0 — first release."
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/loopcast647/digi-vpn/releases/download/v1.1/DigiVPN.apk",
+  "notes": "Digi VPN v1.1 \u2014 USA, UK, Canada, Germany, France servers added; Philippines free-account steps; power button, country names and server list fixes."
 }
